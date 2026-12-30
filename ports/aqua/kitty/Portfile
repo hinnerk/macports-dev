@@ -1,5 +1,10 @@
 # -*- coding: utf-8; mode: tcl; tab-width: 4; indent-tabs-mode: nil; c-basic-offset: 4 -*- vim:fenc=utf-8:ft=tcl:et:sw=4:ts=4:sts=4
 
+# Based on aqua/kitty/Portfile from macports-ports
+# (https://github.com/macports/macports-ports), maintained there by
+# judaew (https://github.com/judaew). Licensed under the MacPorts BSD
+# license, see ../../LICENSE.
+
 PortSystem          1.0
 PortGroup           github 1.0
 PortGroup           python 1.0
@@ -8,7 +13,7 @@ PortGroup           openssl 1.0
 # TODO: Test port on the macOS 10.12 - macOS 10.15. Because kitty replaces the
 # librsync with libxxhash, new versions can work
 # correctly again.
-github.setup        kovidgoyal kitty 0.50.0 v
+github.setup        kovidgoyal kitty 0.51.1 v
 github.tarball_from releases
 revision            0
 
@@ -24,9 +29,9 @@ homepage            https://sw.kovidgoyal.net/kitty/
 use_xz              yes
 
 checksums           ${distfiles} \
-                    rmd160  0fdf2dcc32f536afdb88d6dff05d60f216a9b52e \
-                    sha256  01f20d0b253af0a7e041394a501adc83483f2eee01faf607a933c028343ab71a \
-                    size    12366388
+                    rmd160  4283f664b0113da58650988a8fbd2f5f70cc3b47 \
+                    sha256  d10050949feed8bfa584eb28c2a458996aa6e96d9c6b199f8f03980e37c42312 \
+                    size    12471416
 
 if {${os.major} <= 15} {
     # See https://github.com/kovidgoyal/kitty/issues/2700
