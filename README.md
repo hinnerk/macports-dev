@@ -79,3 +79,9 @@ One unwrapped line per entry, oldest first, new entries appended: date, full `ca
 - 2026-12-30 devel/git-annex updated to 10.20261221
 - 2026-12-30 devel/git-annex changed: depends on port:botan (mandatory since 10.20261113) and links /usr/lib first to avoid the MacPorts libiconv clash
 - 2026-12-30 finance/hledger updated to 2.0.3
+- 2026-12-30 security/age-plugin-yubikey added version 0.6.0: official port is at 0.5.1; drop when the official port has 0.6.0 or newer
+- 2026-12-30 mail/dmarc-report-converter added version 0.8.1: official port is at 0.6.5 and untouched since 2022 except for a mass edit; drop when the official port has 0.8.1 or newer
+- 2026-12-30 mail/dmarc-report-converter changed: no go.vendors, the upstream tarball ships its own vendor directory
+- 2026-12-30 aqua/kitty added version 0.51.1: official port is at 0.50.0; drop when the official port has 0.51.1 or newer
+- 2026-12-30 security/minisign added version 2.0.1: official port is at 0.12; drop when the official port has 2.0.1 or newer
+- 2026-12-30 science/rtl-sdr added version 2.0.3: official port is at 2.0.2; drop when the official port has 2.0.3 or newer
