@@ -9,7 +9,7 @@ PortSystem          1.0
 PortGroup           github 1.0
 PortGroup           haskell_stack 1.0
 
-github.setup        simonmichael hledger 1.99.6
+github.setup        hledgerorg hledger 2.0.3
 github.tarball_from archive
 revision            0
 categories          finance textproc haskell
@@ -31,9 +31,9 @@ long_description    \
     entry accounting.
 homepage            https://hledger.org
 
-checksums           rmd160  ab25094e559097489a534075b76f2f1dcc83403e \
-                    sha256  46373012d670b6b236090347a0197cb74e1b89e0e1a857394baaad7cc6e66de0 \
-                    size    4714356
+checksums           rmd160  46406dfe068f2d863b64b930b068d9d795d4545f \
+                    sha256  c41ba45f5094891750988d4d2273202749433599358b7f8597831e68bd08e0f5 \
+                    size    5085774
 
 post-destroot {
     # Add man-pages
