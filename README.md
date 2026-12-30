@@ -76,3 +76,6 @@ One unwrapped line per entry, oldest first, new entries appended: date, full `ca
 - 2026-11-09 devel/git-annex changed: no longer depends on port:ghc (the lts-24 resolver needs GHC 9.10, port:ghc is 9.14, so stack downloads its own GHC anyway)
 - 2026-11-09 finance/hledger added version 1.99.6, the most recent beta; drop when 2.0 is out and the official port keeps up with releases
 - 2026-11-09 devel/glib2 removed: official port now has a dbus variant; use -dbus
+- 2026-12-30 devel/git-annex updated to 10.20261221
+- 2026-12-30 devel/git-annex changed: depends on port:botan (mandatory since 10.20261113) and links /usr/lib first to avoid the MacPorts libiconv clash
+- 2026-12-30 finance/hledger updated to 2.0.3
